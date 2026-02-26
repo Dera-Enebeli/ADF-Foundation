@@ -429,7 +429,7 @@ export default function Home() {
           </h2>
         </motion.div>
 
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 xl:grid-cols-5 gap-6">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {programs.map((program, i) => (
             <motion.div
               key={program.title}
