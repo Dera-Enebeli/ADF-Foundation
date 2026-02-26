@@ -6,7 +6,7 @@ import {
   Menu, X, Palette, Award, Users, Globe, BookOpen, 
   Heart, ArrowRight, Mail, Instagram, Linkedin, Twitter,
   Sparkles, Building2, GraduationCap, Brush, TrendingUp,
-  ShoppingBag, Handshake
+  Handshake
 } from "lucide-react";
 
 const stats = [
@@ -19,7 +19,7 @@ const stats = [
 const aboutCards = [
   { icon: GraduationCap, title: "Education", desc: "Art education and workshops for aspiring artists..." },
   { icon: Palette, title: "Exhibitions", desc: "Platforms to showcase African artistic excellence" },
-  { icon: Users, title: "Mentorship", desc: "Connecting artists with established creators worldwide" },
+  { icon: Users, title: "Mentorship", desc: "Connecting artists with established creators" },
   { icon: Sparkles, title: "Innovation", desc: "Supporting new media and contemporary art forms" },
 ];
 
@@ -34,10 +34,9 @@ const galleryItems = [
 const programs = [
   { icon: Building2, title: "Artist Residencies", desc: "Immersive programs where artists develop their craft while connecting with international creative communities." },
   { icon: BookOpen, title: "Art Education", desc: "Workshops, masterclasses, and educational resources bringing art appreciation to underserved communities." },
-  { icon: Globe, title: "Global Exhibitions", desc: "Curated shows bringing African art to major galleries and museums around the world." },
+  { icon: Globe, title: "Exhibitions", desc: "Curated shows bringing African art to galleries and museums." },
   { icon: TrendingUp, title: "Grants & Funding", desc: "Financial support for artists pursuing ambitious projects and cultural initiatives." },
-  { icon: ShoppingBag, title: "Art Marketplace", desc: "Connecting collectors with authentic African artwork while ensuring fair compensation for artists." },
-  { icon: Handshake, title: "Cultural Exchange", desc: "Building bridges between African artists and the global creative ecosystem through partnerships." },
+  { icon: Handshake, title: "Cultural Exchange", desc: "Building bridges between African artists and the creative ecosystem through partnerships." },
 ];
 
 export default function Home() {
@@ -388,9 +387,9 @@ export default function Home() {
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
         >
-          <span className="text-[var(--accent)] font-semibold uppercase tracking-widest">Our Collection</span>
+          <span className="text-[var(--accent)] font-semibold uppercase tracking-widest">Photo Gallery</span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-[var(--dark)] mt-4" style={{ fontFamily: "var(--font-playfair)" }}>
-            Celebrating African Artistry
+            A Look at Past Events
           </h2>
         </motion.div>
 
@@ -430,7 +429,7 @@ export default function Home() {
           </h2>
         </motion.div>
 
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 xl:grid-cols-5 gap-6">
           {programs.map((program, i) => (
             <motion.div
               key={program.title}
@@ -466,7 +465,7 @@ export default function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            Art is not what you see, but what you make others see. Through the Africa Art Fund, we&apos;re ensuring that the vibrant voices of African artists are heard across the globe.
+            My art addresses my internal tension between my deep love for Nigeria, my country of birth, and my strong appreciation for Western culture, which has profoundly influenced both my life and my art.
           </motion.p>
           <motion.p 
             className="text-[var(--primary)] font-semibold mt-8"
@@ -475,7 +474,7 @@ export default function Home() {
             transition={{ delay: 0.3 }}
             viewport={{ once: true }}
           >
-            — Founder, Africa Art Fund
+            — Njideka Akunyili Crosby, Artist
           </motion.p>
         </div>
       </section>
