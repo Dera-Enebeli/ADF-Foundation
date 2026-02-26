@@ -255,7 +255,7 @@ export default function Home() {
           >
             Empowering <span className="text-[var(--primary)] relative">
               African
-              <span className="absolute bottom-1 left-0 w-full h-2 bg-[rgba(232,185,49,0.3)] -z-10" />
+              <span className="absolute bottom-1 left-0 w-full h-2 bg-[rgba(64,224,208,0.3)] -z-10" />
             </span> Artists
           </motion.h1>
 
