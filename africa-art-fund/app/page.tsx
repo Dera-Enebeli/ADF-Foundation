@@ -430,7 +430,29 @@ export default function Home() {
         </motion.div>
 
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {programs.map((program, i) => (
+          {programs.slice(0, 3).map((program, i) => (
+            <motion.div
+              key={program.title}
+              className="bg-white p-8 rounded-2xl text-center relative overflow-hidden group"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: i * 0.1 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -10 }}
+            >
+              <div className="absolute top-0 left-0 w-full h-1 bg-[var(--primary)] scale-x-0 group-hover:scale-x-100 transition-transform duration-300" />
+              <motion.div 
+                className="w-20 h-20 bg-[var(--warm)] rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-[var(--primary)] group-hover:scale-110 transition-all duration-300"
+              >
+                <program.icon className="w-10 h-10 text-[var(--dark)]" />
+              </motion.div>
+              <h3 className="text-xl font-bold text-[var(--dark)] mb-4" style={{ fontFamily: "var(--font-playfair)" }}>{program.title}</h3>
+              <p className="text-[var(--text-light)] text-sm leading-relaxed">{program.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+        <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
+          {programs.slice(3).map((program, i) => (
             <motion.div
               key={program.title}
               className="bg-white p-8 rounded-2xl text-center relative overflow-hidden group"
