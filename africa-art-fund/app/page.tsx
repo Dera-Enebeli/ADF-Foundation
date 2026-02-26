@@ -124,7 +124,7 @@ export default function Home() {
             >
               ✦
             </motion.div>
-            <span className="text-xl font-bold" style={{ fontFamily: "var(--font-playfair)" }}>AAF</span>
+            <span className="text-xl font-bold" style={{ fontFamily: "var(--font-playfair)" }}>AFAF</span>
           </motion.a>
 
           <div className="hidden md:flex items-center gap-10">
@@ -553,7 +553,7 @@ export default function Home() {
                 >
                   ✦
                 </motion.div>
-                <span className="text-xl font-bold" style={{ fontFamily: "var(--font-playfair)" }}>AAF</span>
+                <span className="text-xl font-bold" style={{ fontFamily: "var(--font-playfair)" }}>AFAF</span>
               </a>
               <p className="text-white/60 text-sm leading-relaxed">
                 The Africa Art Fund is a pan-African charity dedicated to nurturing artistic talent, preserving cultural heritage, and creating opportunities for artists across the continent.
