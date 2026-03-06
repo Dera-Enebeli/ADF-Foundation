@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #007F52;
+  --color-primary-dark: #005A3C;
+  --color-secondary: #004A87;
+  --color-accent: #EF1746;
+  --color-orange: #F99A22;
+  --color-softgray: #F8F9FA;
+  --color-dark: #27282C;
+  --color-white: #FFFFFF;
+  
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #27282C;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+.bg-gradient-subtle {
+  background: linear-gradient(180deg, #F8F9FA 0%, #EDF2F7 100%);
+}
+
+.bg-gradient-warm {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF8F0 100%);
+}
+
+.bg-gradient-cool {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F0F7FF 100%);
+}
